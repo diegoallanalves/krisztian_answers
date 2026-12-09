@@ -1,0 +1,97 @@
+---
+title: "Krisztian - GitHub Practice"
+author: "Krisztian - enter your surname"
+output: html_document
+---
+
+# Purpose
+
+Practise saving, staging, committing, pushing and pulling changes using a
+separate practice repository, not your actual exam repository.
+
+# Exercise 1: First commit
+
+Change the sentence below to include your name, then save this file.
+
+My name is Krisztian, and I am learning GitHub.
+
+Open the RStudio Terminal (not the R Console):
+
+```bash
+git status
+git add github_practice.Rmd
+git commit -m "Complete first practice exercise"
+git push
+```
+
+Open your repository on GitHub and check that your edited sentence appears.
+
+# Exercise 2: Change some R code
+
+Run this chunk, then change the values and run it again.
+
+```{r}
+values <- c(10, 20, 30, 40, 50)
+mean(values)
+barplot(values, col = "steelblue", main = "Practice chart")
+```
+
+Save the file. Run these commands in the Terminal:
+
+```bash
+git status
+git diff
+git add github_practice.Rmd
+git commit -m "Update practice chart"
+git push
+```
+
+# Exercise 3: Pull a change from GitHub
+
+1. Make sure your local work is saved and pushed.
+2. Open github_practice.Rmd on GitHub in your practice repository.
+3. Click the pencil (Edit), change the sentence below, and commit directly
+   to the same branch.
+4. Return to the RStudio Terminal and run:
+
+```bash
+git status
+git pull
+git log -3 --oneline
+```
+
+Remote practice note: Change this sentence on GitHub.
+
+Check that the new sentence appears in your local file. Reload the file
+in RStudio if prompted.
+
+# Exercise 4: Final submission practice
+
+Write one sentence explaining what you learned:
+
+**My reflection:** Replace this text.
+
+Click Knit to test the document, then save and run:
+
+```bash
+git add github_practice.Rmd
+git commit -m "Finish GitHub practice"
+git push
+git status
+git log -1 --oneline
+```
+
+Confirm that your latest commit is visible on GitHub.
+
+# Quick checklist
+
+- [ ] I cloned a practice repository into RStudio.
+- [ ] I saved, staged, committed and pushed my changes.
+- [ ] I edited a file on GitHub and pulled the change into RStudio.
+- [ ] I checked my commit history and latest remote version.
+- [ ] I knitted this RMarkdown document successfully.
+
+**Remember:** Save changes locally before committing. Push sends local
+commits to GitHub; pull brings remote changes into your local repository.
+If Git reports a conflict, stop and inspect the message rather than
+force-pushing.
