@@ -4,6 +4,8 @@ author: "Krisztian - enter your surname"
 output: html_document
 ---
 
+Hi bla bla bla
+
 # Purpose
 
 Practise saving, staging, committing, pushing and pulling changes using a
