@@ -3,8 +3,7 @@ title: "Krisztian - GitHub Practice"
 author: "Krisztian - enter your surname"
 output: html_document
 ---
-
-Hi bla bla bla
+xxxcd
 
 # Purpose
 
