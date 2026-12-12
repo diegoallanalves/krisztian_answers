@@ -1,0 +1,1229 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_001",
+        "msoa21nm": "Fictional area 01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.31,
+              51.38
+            ],
+            [
+              -0.25,
+              51.38
+            ],
+            [
+              -0.25,
+              51.425
+            ],
+            [
+              -0.31,
+              51.425
+            ],
+            [
+              -0.31,
+              51.38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_002",
+        "msoa21nm": "Fictional area 02"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.25,
+              51.38
+            ],
+            [
+              -0.19,
+              51.38
+            ],
+            [
+              -0.19,
+              51.425
+            ],
+            [
+              -0.25,
+              51.425
+            ],
+            [
+              -0.25,
+              51.38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_003",
+        "msoa21nm": "Fictional area 03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.19,
+              51.38
+            ],
+            [
+              -0.13,
+              51.38
+            ],
+            [
+              -0.13,
+              51.425
+            ],
+            [
+              -0.19,
+              51.425
+            ],
+            [
+              -0.19,
+              51.38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_004",
+        "msoa21nm": "Fictional area 04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.13,
+              51.38
+            ],
+            [
+              -0.07,
+              51.38
+            ],
+            [
+              -0.07,
+              51.425
+            ],
+            [
+              -0.13,
+              51.425
+            ],
+            [
+              -0.13,
+              51.38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_005",
+        "msoa21nm": "Fictional area 05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.07,
+              51.38
+            ],
+            [
+              -0.01,
+              51.38
+            ],
+            [
+              -0.01,
+              51.425
+            ],
+            [
+              -0.07,
+              51.425
+            ],
+            [
+              -0.07,
+              51.38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_006",
+        "msoa21nm": "Fictional area 06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.01,
+              51.38
+            ],
+            [
+              0.05,
+              51.38
+            ],
+            [
+              0.05,
+              51.425
+            ],
+            [
+              -0.01,
+              51.425
+            ],
+            [
+              -0.01,
+              51.38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_007",
+        "msoa21nm": "Fictional area 07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.31,
+              51.425
+            ],
+            [
+              -0.25,
+              51.425
+            ],
+            [
+              -0.25,
+              51.47
+            ],
+            [
+              -0.31,
+              51.47
+            ],
+            [
+              -0.31,
+              51.425
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_008",
+        "msoa21nm": "Fictional area 08"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.25,
+              51.425
+            ],
+            [
+              -0.19,
+              51.425
+            ],
+            [
+              -0.19,
+              51.47
+            ],
+            [
+              -0.25,
+              51.47
+            ],
+            [
+              -0.25,
+              51.425
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_009",
+        "msoa21nm": "Fictional area 09"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.19,
+              51.425
+            ],
+            [
+              -0.13,
+              51.425
+            ],
+            [
+              -0.13,
+              51.47
+            ],
+            [
+              -0.19,
+              51.47
+            ],
+            [
+              -0.19,
+              51.425
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_010",
+        "msoa21nm": "Fictional area 10"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.13,
+              51.425
+            ],
+            [
+              -0.07,
+              51.425
+            ],
+            [
+              -0.07,
+              51.47
+            ],
+            [
+              -0.13,
+              51.47
+            ],
+            [
+              -0.13,
+              51.425
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_011",
+        "msoa21nm": "Fictional area 11"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.07,
+              51.425
+            ],
+            [
+              -0.01,
+              51.425
+            ],
+            [
+              -0.01,
+              51.47
+            ],
+            [
+              -0.07,
+              51.47
+            ],
+            [
+              -0.07,
+              51.425
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_012",
+        "msoa21nm": "Fictional area 12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.01,
+              51.425
+            ],
+            [
+              0.05,
+              51.425
+            ],
+            [
+              0.05,
+              51.47
+            ],
+            [
+              -0.01,
+              51.47
+            ],
+            [
+              -0.01,
+              51.425
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_013",
+        "msoa21nm": "Fictional area 13"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.31,
+              51.47
+            ],
+            [
+              -0.25,
+              51.47
+            ],
+            [
+              -0.25,
+              51.515
+            ],
+            [
+              -0.31,
+              51.515
+            ],
+            [
+              -0.31,
+              51.47
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_014",
+        "msoa21nm": "Fictional area 14"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.25,
+              51.47
+            ],
+            [
+              -0.19,
+              51.47
+            ],
+            [
+              -0.19,
+              51.515
+            ],
+            [
+              -0.25,
+              51.515
+            ],
+            [
+              -0.25,
+              51.47
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_015",
+        "msoa21nm": "Fictional area 15"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.19,
+              51.47
+            ],
+            [
+              -0.13,
+              51.47
+            ],
+            [
+              -0.13,
+              51.515
+            ],
+            [
+              -0.19,
+              51.515
+            ],
+            [
+              -0.19,
+              51.47
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_016",
+        "msoa21nm": "Fictional area 16"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.13,
+              51.47
+            ],
+            [
+              -0.07,
+              51.47
+            ],
+            [
+              -0.07,
+              51.515
+            ],
+            [
+              -0.13,
+              51.515
+            ],
+            [
+              -0.13,
+              51.47
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_017",
+        "msoa21nm": "Fictional area 17"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.07,
+              51.47
+            ],
+            [
+              -0.01,
+              51.47
+            ],
+            [
+              -0.01,
+              51.515
+            ],
+            [
+              -0.07,
+              51.515
+            ],
+            [
+              -0.07,
+              51.47
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_018",
+        "msoa21nm": "Fictional area 18"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.01,
+              51.47
+            ],
+            [
+              0.05,
+              51.47
+            ],
+            [
+              0.05,
+              51.515
+            ],
+            [
+              -0.01,
+              51.515
+            ],
+            [
+              -0.01,
+              51.47
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_019",
+        "msoa21nm": "Fictional area 19"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.31,
+              51.515
+            ],
+            [
+              -0.25,
+              51.515
+            ],
+            [
+              -0.25,
+              51.56
+            ],
+            [
+              -0.31,
+              51.56
+            ],
+            [
+              -0.31,
+              51.515
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_020",
+        "msoa21nm": "Fictional area 20"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.25,
+              51.515
+            ],
+            [
+              -0.19,
+              51.515
+            ],
+            [
+              -0.19,
+              51.56
+            ],
+            [
+              -0.25,
+              51.56
+            ],
+            [
+              -0.25,
+              51.515
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_021",
+        "msoa21nm": "Fictional area 21"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.19,
+              51.515
+            ],
+            [
+              -0.13,
+              51.515
+            ],
+            [
+              -0.13,
+              51.56
+            ],
+            [
+              -0.19,
+              51.56
+            ],
+            [
+              -0.19,
+              51.515
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_022",
+        "msoa21nm": "Fictional area 22"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.13,
+              51.515
+            ],
+            [
+              -0.07,
+              51.515
+            ],
+            [
+              -0.07,
+              51.56
+            ],
+            [
+              -0.13,
+              51.56
+            ],
+            [
+              -0.13,
+              51.515
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_023",
+        "msoa21nm": "Fictional area 23"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.07,
+              51.515
+            ],
+            [
+              -0.01,
+              51.515
+            ],
+            [
+              -0.01,
+              51.56
+            ],
+            [
+              -0.07,
+              51.56
+            ],
+            [
+              -0.07,
+              51.515
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_024",
+        "msoa21nm": "Fictional area 24"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.01,
+              51.515
+            ],
+            [
+              0.05,
+              51.515
+            ],
+            [
+              0.05,
+              51.56
+            ],
+            [
+              -0.01,
+              51.56
+            ],
+            [
+              -0.01,
+              51.515
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_025",
+        "msoa21nm": "Fictional area 25"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.31,
+              51.56
+            ],
+            [
+              -0.25,
+              51.56
+            ],
+            [
+              -0.25,
+              51.605
+            ],
+            [
+              -0.31,
+              51.605
+            ],
+            [
+              -0.31,
+              51.56
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_026",
+        "msoa21nm": "Fictional area 26"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.25,
+              51.56
+            ],
+            [
+              -0.19,
+              51.56
+            ],
+            [
+              -0.19,
+              51.605
+            ],
+            [
+              -0.25,
+              51.605
+            ],
+            [
+              -0.25,
+              51.56
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_027",
+        "msoa21nm": "Fictional area 27"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.19,
+              51.56
+            ],
+            [
+              -0.13,
+              51.56
+            ],
+            [
+              -0.13,
+              51.605
+            ],
+            [
+              -0.19,
+              51.605
+            ],
+            [
+              -0.19,
+              51.56
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_028",
+        "msoa21nm": "Fictional area 28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.13,
+              51.56
+            ],
+            [
+              -0.07,
+              51.56
+            ],
+            [
+              -0.07,
+              51.605
+            ],
+            [
+              -0.13,
+              51.605
+            ],
+            [
+              -0.13,
+              51.56
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_029",
+        "msoa21nm": "Fictional area 29"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.07,
+              51.56
+            ],
+            [
+              -0.01,
+              51.56
+            ],
+            [
+              -0.01,
+              51.605
+            ],
+            [
+              -0.07,
+              51.605
+            ],
+            [
+              -0.07,
+              51.56
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_030",
+        "msoa21nm": "Fictional area 30"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.01,
+              51.56
+            ],
+            [
+              0.05,
+              51.56
+            ],
+            [
+              0.05,
+              51.605
+            ],
+            [
+              -0.01,
+              51.605
+            ],
+            [
+              -0.01,
+              51.56
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_031",
+        "msoa21nm": "Fictional area 31"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.31,
+              51.605
+            ],
+            [
+              -0.25,
+              51.605
+            ],
+            [
+              -0.25,
+              51.65
+            ],
+            [
+              -0.31,
+              51.65
+            ],
+            [
+              -0.31,
+              51.605
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_032",
+        "msoa21nm": "Fictional area 32"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.25,
+              51.605
+            ],
+            [
+              -0.19,
+              51.605
+            ],
+            [
+              -0.19,
+              51.65
+            ],
+            [
+              -0.25,
+              51.65
+            ],
+            [
+              -0.25,
+              51.605
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_033",
+        "msoa21nm": "Fictional area 33"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.19,
+              51.605
+            ],
+            [
+              -0.13,
+              51.605
+            ],
+            [
+              -0.13,
+              51.65
+            ],
+            [
+              -0.19,
+              51.65
+            ],
+            [
+              -0.19,
+              51.605
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_034",
+        "msoa21nm": "Fictional area 34"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.13,
+              51.605
+            ],
+            [
+              -0.07,
+              51.605
+            ],
+            [
+              -0.07,
+              51.65
+            ],
+            [
+              -0.13,
+              51.65
+            ],
+            [
+              -0.13,
+              51.605
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_035",
+        "msoa21nm": "Fictional area 35"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.07,
+              51.605
+            ],
+            [
+              -0.01,
+              51.605
+            ],
+            [
+              -0.01,
+              51.65
+            ],
+            [
+              -0.07,
+              51.65
+            ],
+            [
+              -0.07,
+              51.605
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "msoa21cd": "FAKE_MSOA_036",
+        "msoa21nm": "Fictional area 36"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.01,
+              51.605
+            ],
+            [
+              0.05,
+              51.605
+            ],
+            [
+              0.05,
+              51.65
+            ],
+            [
+              -0.01,
+              51.65
+            ],
+            [
+              -0.01,
+              51.605
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

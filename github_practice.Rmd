@@ -3,7 +3,6 @@ title: "Krisztian - GitHub Practice"
 author: "Krisztian - enter your surname"
 output: html_document
 ---
-xxxcdcssdvdvsdvdvdsdvsdvds
 
 # Purpose
 
@@ -95,4 +94,4 @@ Confirm that your latest commit is visible on GitHub.
 **Remember:** Save changes locally before committing. Push sends local
 commits to GitHub; pull brings remote changes into your local repository.
 If Git reports a conflict, stop and inspect the message rather than
-force-pushing.xxx
+force-pushing.
