@@ -1,29 +1,52 @@
 ---
-title: "exam try"
-output: html_document
-date: "2026-12-15"
+title: "Exam CASA0005"
+author: "LiKun Krisztian Yang"
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
+Student Number: 23147867
+
+## Originality Declaration
+
+I, LiKun Krisztian Yang, confirm that the work presented in this assessment is my own. Where information has been derived from other sources, I confirm that this has been indicated in the work.
+
+## AI Declaration
+uoaidaspoifospio
+
+# 1. Initial project scope
+
+- Project Background: I am trying to understand why some clients are so interested in ASB?
+
+- Research Question: In our practice area would be possible to find similar ASB rates spatially clustered?
+
+- NULL Hyphothesis: I will investigate whether ASB rates are randomly distributed across areas, testing the null hypothesis that there is no spatial clustering.
+
+- Datasets: The datasets will include reported incidents, area boundaries and population numbers. Before figuring out ASB rates, I will double check the dates, incomplete records, and also to verify the measurement units and identify potential issues in every single data source.
+ 
+- Data Preperation: I will work on a full ETL approach. This will include: clean all the records, especially convert cooridinates, using a projected CRS. Then I will select an area to study with the counting of incidents and calculated rates.
+
+- Analysis Plan: I will use Global Moran's I to test spatial associations across the study area, followed by Local Moran's I to identify clusters and outliers.
+
+- Limitations:Potential reporting bias, inaccurate locations, estimated population figures, geographical boundaries and the selection of neighbouring areas.
+
+# Why am I using rates? 
+# Answer: Calculating rates makes it much easier to make a comparison between areas and different numbers of residents. Total figures may show an inaccurate impression, as more populated areas obviously may result in higher number of reported incidents.
+
+# 2. ETL
+ 
+## 2.1 Before we start everything, we must install the libraries, I run the codes below one times only
+ 
+```{r install, eval=FALSE}
+# install.packages(c("tidyverse", "sf", "janitor", "spdep", "ggspatial"))
 ```
 
-## R Markdown
-
-This is an R Markdown document. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see <http://rmarkdown.rstudio.com>.
-
-When you click the **Knit** button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document. You can embed an R code chunk like this:
-
-```{r cars}
-summary(cars)
+From now on, I will run the code in an R Markdown file, where the datasets will be loaded from the folder called "data". Each code chunk will be executed individually by pressing the play button beside it and checking the results. Relative file paths will be used, and the current working directory can be verified using the getwd() function.
+ 
+```{r setup}
+library(tidyverse)
+library(sf)
+library(janitor)
+library(spdep)
+library(ggspatial)
+getwd()
+list.files("data")
 ```
-
-## Including Plots
-
-You can also embed plots, for example:
-
-```{r pressure, echo=FALSE}
-plot(pressure)
-```
-
-Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
